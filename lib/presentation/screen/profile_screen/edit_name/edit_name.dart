@@ -52,7 +52,7 @@ class EditName extends StatelessWidget {
               onTap: () {},
               name: StaticString.saveChanges,
               titleColor: AppColors.paperColor,
-              buttBackgroundColor: AppColors.buttonBackgroundColor,
+              buttBackgroundColor: AppColors.forestColor ,
             ),
           ],
         ),

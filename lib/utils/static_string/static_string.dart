@@ -10,7 +10,7 @@ class StaticString {
   static const String password = "Password";
   static const String forgetPassword = "Forget password?";
   static const String newToBazaarly = "New to Bazaarly?";
-  static const String createAnAccount= " Create an account";
+  static const String createAnAccount= "Create an account";
   // static const String login="Bazaarly";
 
   ///======================> forget your password <========================
@@ -43,7 +43,9 @@ class StaticString {
   static const String useOneAccount = "Use one account to buy and sell.";
   static const String fullName = "Full name";
   static const String createAccount = "Create account";
-  static const String alreadyHaveAn = "Already have an account? Log in";
+  static const String alreadyHaveAn = "Already have an account?";
+  static const String yourName="Your name";
+  static const String atLeast6Characters="At least 6 characters";
   // static const String login="Bazaarly";
 
   ///======================>  Edit Name <=========================

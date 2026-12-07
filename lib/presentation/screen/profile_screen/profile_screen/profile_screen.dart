@@ -27,7 +27,7 @@ class ProfileScreen extends StatelessWidget {
                   height: 35,
                   width: 35,
                   decoration: BoxDecoration(
-                    color: AppColors.buttonBackgroundColor,
+                    color: AppColors.forestColor,
                     borderRadius: BorderRadius.circular(12),
                   ),
 

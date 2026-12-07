@@ -1,5 +1,8 @@
+import 'package:bazaarly_app/core/theme/app_radius.dart';
 import 'package:bazaarly_app/presentation/screen/authentication/create_account/create_account.dart';
 import 'package:bazaarly_app/presentation/screen/authentication/forget_password/forget_password.dart';
+import 'package:bazaarly_app/presentation/screen/home_screen/home_screen.dart';
+import 'package:bazaarly_app/presentation/widget/custom_app_bar/custom_app_bar.dart';
 import 'package:bazaarly_app/presentation/widget/custom_button/custom_button.dart';
 import 'package:bazaarly_app/presentation/widget/custom_textFormField/custom_text_form_field.dart';
 import 'package:bazaarly_app/utils/app-colors/app_colors.dart';
@@ -19,34 +22,7 @@ class LoginScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             SizedBox(height: 20),
-            Row(
-              spacing: 10,
-              children: [
-                Container(
-                  height: 35,
-                  width: 35,
-                  decoration: BoxDecoration(
-                    color: AppColors.buttonBackgroundColor,
-                    borderRadius: BorderRadius.circular(12),
-                  ),
-
-                  child: Center(
-                    child: Text(
-                      "B",
-                      style: TextStyle(
-                        color: Colors.white,
-                        fontSize: 22,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                  ),
-                ),
-                Text(
-                  StaticString.bazaarly,
-                  style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700),
-                ),
-              ],
-            ),
+            CustomAppBar(),
 
             ///===================> Welcome Back Text <=======================
             SizedBox(height: 62),
@@ -101,10 +77,13 @@ class LoginScreen extends StatelessWidget {
             ///========================> Log In Button <==========================
             SizedBox(height: 185),
             CustomButton(
-              onTap: () {},
+              onTap: () {
+
+                Navigator.push(context, MaterialPageRoute(builder: (context) => HomeScreen(),));
+              },
               name: StaticString.login,
                 titleColor: AppColors.paperColor,
-                buttBackgroundColor: AppColors.buttonBackgroundColor,
+                buttBackgroundColor: AppColors.forestColor,
             ),
 
             ///========================> Create An Account Button <==========================

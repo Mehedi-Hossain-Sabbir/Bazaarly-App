@@ -57,7 +57,7 @@ class CheckYourInboxScreen extends StatelessWidget {
                 borderRadius: BorderRadius.circular(99),
               ),
               child: SvgPicture.asset(
-                "assets/inbox_icon/inbox_icon.svg",
+                "assets/icon/icon.svg",
                 width: 40,
                 height: 40,
               ),
@@ -82,7 +82,7 @@ class CheckYourInboxScreen extends StatelessWidget {
               },
               name: StaticString.backToLogIn,
               titleColor: AppColors.paperColor,
-              buttBackgroundColor: AppColors.buttonBackgroundColor,
+              buttBackgroundColor: AppColors.forestColor,
             ),
             ///========================> Try Another Email Button <==========================
             SizedBox(height: 24),

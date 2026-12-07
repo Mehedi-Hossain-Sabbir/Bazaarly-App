@@ -56,7 +56,7 @@ class ForgetPassword extends StatelessWidget {
               },
               name: StaticString.sendResetLink,
               titleColor: AppColors.paperColor,
-              buttBackgroundColor: AppColors.buttonBackgroundColor,
+              buttBackgroundColor: AppColors.forestColor,
             ),
           ],
         ),

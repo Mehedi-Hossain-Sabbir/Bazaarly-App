@@ -67,7 +67,7 @@ class ChangePassword extends StatelessWidget {
               },
               name: StaticString.savePassword,
               titleColor: AppColors.paperColor,
-              buttBackgroundColor: AppColors.buttonBackgroundColor,
+              buttBackgroundColor: AppColors.forestColor,
             ),
           ],
         ),
